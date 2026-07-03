@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Selector Level 2</title>
+    <style>
+        .intro{
+            color: blue;
+        }
+        
+        input[type="text"]{
+        border: 2px solid green;
+       }
+        
+        input[type="password"]{
+            background-color: yellow;
+        } 
+        
+        .special{
+            color: red;
+        }
+.card > p{
+    color: purple;
+}
+.card ~ p {
+    color: orange;
+}
+button{
+    transition:0.4s all;
+
+}
+button:hover{
+  transform: scale(1.03);
+  cursor: pointer;
+}
+ .primary{
+    background-color: black;
+    color: white;
+}
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Advanced Selector Challenge</h1>
+
+        <p class="intro">This is intro paragraph</p>
+        <p>This is normal paragraph</p>
+
+        <input type="text" placeholder="Enter your name">
+        <input type="password" placeholder="Enter password">
+
+        <ul>
+            <li class="item">Home</li>
+            <li class="item special">About</li>
+            <li class="item">Contact</li>
+            <li>Extra</li>
+        </ul>
+
+        <div class="card">
+            <h2>Card Title</h2>
+            <p>Card paragraph</p>
+        </div>
+
+        <p class="after-card">I am after card</p>
+
+        <button class="btn primary">Click Me</button>
+        <button class="btn">Cancel</button>
+
+    </div>
+
+</body>
+</html>

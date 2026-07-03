@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector Chellange from Chat Gpt</title>
+    <style>
+        * {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .main-container>h1 {
+            color: blue;
+        }
+
+        .class {
+            color: green;
+        }
+
+        #ID {
+            color: red;
+
+        }
+
+        ul li {
+            color: purple;
+            
+
+        }
+
+        ul li:first-child {
+            font-weight: bold;
+        }
+        ul li:nth-child(3){
+            display: inline;
+            background-color: yellow;
+        }
+        ul li:last-child{
+            text-decoration: underline;
+        }
+
+        .card h2 {
+            color: orange;
+        }
+
+        button:hover {
+            background-color: brown;
+            cursor: pointer;
+        }
+
+        .card > p {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-container">
+        <h1> Lets Know Something about Nadimul</h1>
+        <p>My Name is Nadimul Islam </p>
+        <p class="class">I am 20 Years Old</p>
+        <p id="ID">I am from Cumilla</p>
+
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+            <li>Photos</li>
+            <li>Exit</li>
+        </ul>
+        <div class="card">
+            <h2>Nadimul Islam </h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum, qui.</p>
+            <button>Learn More</button>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors on HTML Elements</title>
+    <style>
+
+        /* Universal selector  */
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Element selector */
+
+        div {
+            color: red;
+            background-color: lightblue;
+        }
+
+        /* Class selector */
+
+        .card {
+            background-color: red;
+            color: white;
+        }
+
+        /* Id selector */
+
+        #green {
+            background-color: green;
+            color: white;
+        }
+
+        /* Child selector */
+        div>span>article>p {
+            background-color: yellow;
+            color: black;
+        }
+
+        /* Descendant selector */
+        .container p {
+            background-color: pink;
+            color: red;
+        }
+
+        /* pseudo selectors */
+        a:visited{
+            background-color: gray;
+            color: red;
+        }
+
+        a:link{
+            background-color: green;
+            color: white;
+        }
+        a:active{
+            background-color: brown;
+            color: white;
+        }
+
+        a:hover{
+            background-color: lightgray;
+            color: green;
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- This is an example of element & child selector -->
+    <div>
+        I am a div element
+        <span>
+            <article>
+                <p>I am a paragraph inside the card</p>
+            </article>
+        </span>
+    </div>
+    <!-- This is an example of class selector -->
+    <div class="card">
+        I am a class selector
+    </div>
+    <!-- This is an example of id selector  -->
+    <div id="green">
+        I am an id selector
+    </div>
+    <!-- This is an example of Desendent selector -->
+    <div class="container">
+        <article>
+            <span>
+                <p>I am a paragraph inside the container</p>
+            </span>
+        </article>
+    </div>
+
+    <a href="https://www.google.com">GO to Google</a>
+
+    <a href="https://www.youtube.com">YOU TUBE</a>
+
+</body>
+
+</html>

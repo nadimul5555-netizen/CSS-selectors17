@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS selectors</title>
+    <style>
+        /* This is an example of Elements Selectors */
+        div {
+            color: red;
+            background-color: yellow;
+        }
+
+        /* This is an example of Class selectors */
+
+        .Class_Selectors {
+            background-color: red;
+            color: white;
+        }
+
+        /* This is an example of id Selectors */
+        #ID_Selectors {
+            background-color: green;
+            color: yellow;
+        }
+
+        /* This is an example of Child Selector */
+        div>p {
+            background-color: brown;
+            color: yellow;
+        }
+
+        /* This is an example of Desendant Selector  */
+        div p {
+            background-color: brown;
+            color: yellow;
+        }
+
+        /* This is an example of Univalsal Selectors  */
+        * {
+            padding: 0;
+            margin: 0;
+            border: 2px solid gray;
+        }
+
+        /* thos are the example of Pseodo Selectors  */
+        /* a:active{
+            background-color: green;
+         } */
+
+        /* a:hover{
+            background-color: lightblue;
+         } */
+
+        /* a:link {
+            background-color: yellow;
+         } */
+        a:visited {
+            color: red;
+        }
+
+        p:first-child{
+            background-color: brown;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <p>This is first Child</p>
+        <p>This is second Child</p>
+    </section>
+    <a href="https://www.google.com">Google</a>
+    <a href="https://www.facebook2.com">Facebook</a>
+    <div>This is an example of Elements Selectors
+        <article>
+            <p>This is Peragrafh inside div</p>
+        </article>
+    </div>
+
+    <div class="Class_Selectors">
+        This is an example of Class selectors
+    </div>
+    <div id="ID_Selectors">This is an example of id Selectors</div>
+</body>
+
+</html>

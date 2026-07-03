@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+
+    <style>
+        /* Element selectors */
+        div {
+             background-color: lightblue; 
+             color: blanchedalmond; 
+        }
+
+        /* Class selectors */
+        .red {
+             background-color: red;
+        }
+
+        /* ID selectors */
+        #green {
+            background-color: lightgreen;
+            color: pink;
+        }
+
+        /* class selectors*/
+        .blue {
+            background-color: rgb(255, 116, 2);
+            color: blue;
+        }
+
+        /* child selector */
+        div>p {
+            background-color: lightgray;
+            color: black;
+        }
+
+        /* Descendent selector */
+        div p {
+            background-color: lightyellow;
+            color: black;
+        }
+
+        /* Universal selector */
+        * {
+            padding: 0;
+            margin: 0;
+
+        }
+
+        /* Pceudo class selector */
+        a:visited {
+            background-color: lightpink;
+        }
+
+        a:link {
+            background-color: lightblue;
+        }
+
+        a:active {
+            background-color: lightgreen;
+        }
+
+        a:hover {
+            background-color: lightgray;
+        }
+
+        a:focus {
+            background-color: lightcoral;
+        }
+
+        /* sibling selector */
+        div+p {
+            /* background-color: lightcoral; */
+        }
+
+        /* General sibling selector */
+        div~p {
+            color: lightcoral;
+        }
+
+        /* First Child selector  */
+        ul li:first-child {
+            /* background-color: lightblue; */
+        }
+
+        /* Last Child selector  */
+        ul li:last-child {
+            color: lightcoral;
+        }
+
+        /* nth child selector   */
+        ul li:nth-child(2) {
+            background-color: lightyellow;
+        }
+
+        /* nth of type selector   */
+        ul li:nth-of-type(3) {
+            background-color: lightgreen;
+        }
+
+        /* first of type selector  */
+        ul li:first-of-type {
+            background-color: lightpink;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="index2.html">Index2</a>
+        <a href="index3.html">Index3</a>
+        <a href="Selectors-7-2-2026.html">27-2-2026</a>
+        <a href="Gpt Questions.html">Gpt1</a>
+        <a href="Gpt-questions2.html">Gpt2</a>
+        <a href="Chat-gpt-chellange.html">Chat Gpt</a>
+        <a href="Chat-gpt-chellange1.html">Chat Gpt2</a>
+    </nav>
+    <!-- element Selectors -->
+    <div>
+        <H1>Element Selectors</H1>
+    </div>
+    <!-- class selectors -->
+
+    <div class="red , blue">
+        <H1>Class Selectors</H1>
+    </div>
+
+    <!-- Id Selectors -->
+    <div id="green">
+        <H1>ID Selectors</H1>
+    </div>
+    <!-- child celector -->
+    <div>
+        <h1>Child Selectors</h1>
+        <p>This is a child element.</p>
+    </div>
+    <!-- Descendant selector -->
+    <div>
+        <h1>Descendant Selectors</h1>
+
+        <article>
+            <p>This is a descendant element.</p>
+        </article>
+    </div>
+    <div>
+        <a href="https://google.com">Google</a>
+    </div>
+
+    <!-- Sibling selector -->
+    <div>This is a sibling selector</div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <!-- General sibling selector -->
+    <div>This is a general sibling selector</div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At!</p>
+
+    <!-- First Child, not working, nth child, last child, not working, nth of type, first of type, last of type, only child, only of type, empty selector are not working. -->
+
+    <div class=" ">
+        <ul>
+            <li>Nadimul</li>
+            <li>Hossain</li>
+            <li>Sabbir</li>
+            <li>Mazharul</li>
+            <li>Muzahid</li>
+            <li>Shakil</li>
+        </ul>
+    </div>
+</body>
+
+</html>

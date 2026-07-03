@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors of CSS</title>
+    <style>
+        /* This colled Element selector */
+        div {
+            color: greenyellow;
+            background-color: blueviolet;
+        }
+
+        /* This is called class selector */
+        */ .class-Selector {
+            background-color: rgb(121, 156, 39);
+            color: white;
+        }
+
+        /* This is Called ID selector */
+
+        #ID-Selector {
+            background-color: rgb(202, 37, 166);
+            color: rgb(255, 187, 0);
+        }
+
+        /* This is called child selector  */
+        div>article>p {
+            /* color: oklab(59.336% -0.06271 -0.1369); */
+            /* background-color: rgb(74, 255, 2); */
+        }
+
+
+
+        /* This is Called Descendant selector */
+        div p {
+            /* color: rgb(0, 17, 248); */
+            /* background-color: rgb(255, 255, 0); */
+        }
+
+        div P {
+            background-color: lightblue;
+            color: purple;
+        }
+
+        /* This is called Universal selector */
+        * {
+            padding: 10;
+            margin: 10;
+        }
+        /* This is called Pseudo class selector */
+        a:link{
+            background-color: aliceblue;
+            color: pink;
+        }
+        a:visited{
+            background-color: lightgreen;
+            color: red;
+        }
+       a:active{
+        background-color: green;
+       }
+       a:hover{
+        background-color: brown;
+       }
+    p:first-child{
+        background-color: lightgray;
+        color: yellow;
+    }
+    p:last-child{
+
+        background-color: lightcoral;
+        color: white;
+    }
+       
+    </style>
+</head>
+
+<body>
+    <span>
+        <p>I am the First child of span</p>
+        <p>I am the second child of span</p>
+    </span>
+    <div>
+        <article>
+            <h1>This is a heading and a Element selector also</h1>
+            <p>I am a child Selector of inside the div</p>
+        </article>
+    </div>
+    <div class="class-Selector">
+        <h1>This is Class selector </h1>
+    </div>
+
+    <div id="ID-Selector">
+        <h1>This is ID selector</h1>
+    </div>
+
+    <div>
+        <article>
+            <p>This is a descendant selector example</p>
+            <h3>This is a descendant selector example</h3>
+            <p>This is another descendant selector example</p>
+        </article>
+    </div>
+    <!-- This is an Example of Pseudo Selector -->
+     <!-- <a href="https://www.google.com">Google</a> -->
+      <a href="https://www.facebook.com">Facebook</a>
+</body>
+
+</html>

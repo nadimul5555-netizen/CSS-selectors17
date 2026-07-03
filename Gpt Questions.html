@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gpt Questions</title>
+    <style>
+        /* ans 1 */
+        .card {
+            background-color: lightblue;
+        }
+
+        /* ans 2 */
+        .card p {
+            display: inline;
+            color: red;
+        }
+
+        /* ans 3 */
+        .card .text {
+            background-color: yellow;
+        }
+
+        /* ans 4 */
+
+        .card .active {
+            background-color: blue;
+        }
+
+        /* ans 5 */
+        .nav li:last-child {
+            background-color: gray;
+        }
+
+        /* ans 6 */
+        a[target="_blank"] {
+            background-color: green;
+        }
+
+        /* ans 7 */
+        input:not([type="text"]){
+            background-color: lightblue;
+        }
+
+        /* ans 8 */
+         .card p:not(.active){
+            background-color: brown;
+         }
+
+         /* ans 9 */
+         .nav li:not(.active){
+            background-color: orange;
+         }
+
+         /* ans 10 */
+         .card > p{
+            color: black;
+         }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1 id="title">Welcome</h1>
+
+        <div class="card">
+            <p class="text">Paragraph 1</p>
+            <p>Paragraph 2</p>
+            <a href="#" target="_blank">Link 1</a>
+        </div>
+
+        <div class="card active">
+            <p class="text">Paragraph 3</p>
+            <p class="active">Paragraph 4</p>
+            <a href="#">Link 2</a>
+        </div>
+
+        <ul class="nav">
+            <li>Home</li>
+            <li>About</li>
+            <li class="active">Contact</li>
+        </ul>
+
+        <input type="text" placeholder="Type Here">
+        <input type="password" placeholder="Enter password">
+        <input type="email" placeholder="Enter Email">
+
+    </div>
+</body>
+
+</html>
